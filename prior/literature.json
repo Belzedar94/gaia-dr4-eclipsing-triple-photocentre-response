@@ -1,0 +1,1472 @@
+{
+  "aliases": [
+    "** CPO  259A",
+    "1022649893775425536",
+    "1863968256892850176",
+    "1986834455045955968",
+    "1999938915668373248",
+    "1SWASP J043536.13-005226.5",
+    "2009385266730139264",
+    "2171301960385231488",
+    "248092811557890048",
+    "2942881977422996224",
+    "2966142798743567616",
+    "2MASS J00080446+5253305",
+    "2MASS J00252465-5740576",
+    "2MASS J01064285+5949431",
+    "2MASS J03340985+4650571",
+    "2MASS J04353616-0052266",
+    "2MASS J05473889-1957124",
+    "2MASS J06090625-1806146",
+    "2MASS J06285910+0819492",
+    "2MASS J08460014-2949372",
+    "2MASS J09135611+5254186",
+    "2MASS J09214572-5112312",
+    "2MASS J14004596-7144198",
+    "2MASS J14474895-6025261",
+    "2MASS J17502369+0355274",
+    "2MASS J18225458-1259352",
+    "2MASS J21340119+4955597",
+    "2MASS J22170419+4945051",
+    "2MASS J22405571+4804277",
+    "2MASS J23192679+5712038",
+    "2XMM J091356.1+525418",
+    "3230233289730648576",
+    "3326278791515461120",
+    "395989834300077184",
+    "4152754297407470848",
+    "4205393588382859392",
+    "426220189253173760",
+    "430109436760422656",
+    "4472344707982459008",
+    "4918705781283781888",
+    "5313357131995843072",
+    "5642134370230112768",
+    "5711647277742445824",
+    "5845752443239150208",
+    "5861893759322585984",
+    "5878098391701351552",
+    "AG+46  351",
+    "ATO J068.9006-00.8741",
+    "ATO J092.2761-18.1040",
+    "ATO J119.2105-21.2859",
+    "ATO J131.5006-29.8270",
+    "ATO J138.4839+52.9052",
+    "ATO J267.5987+03.9243",
+    "ATO J334.2674+49.7514",
+    "ATO J340.2321+48.0743",
+    "BD+46   769",
+    "BSD   8-568",
+    "CD-50  4062",
+    "CD-50  4062A",
+    "CD-59  5398",
+    "CPC 20.1  4410",
+    "CPD-50  2278",
+    "CPD-50  2278A",
+    "CPD-59  5714",
+    "CSI+49-21322",
+    "CSI-50  2278 41",
+    "CSI-50  2278 43",
+    "CSI-50  4062 23",
+    "Cl Melotte   20  1089",
+    "Cl* NGC 7243    JFA     812",
+    "DENIS J092145.7-511231",
+    "GALAH 170105002101356",
+    "GSC 00424-00792",
+    "GSC 03313-01181",
+    "GSC 03599-00780",
+    "GSC 05926-00698",
+    "GSC 08178-01572",
+    "GSC 09007-02121",
+    "Gaia DR1 1022649889479792384",
+    "Gaia DR1 1999938911360317952",
+    "Gaia DR1 2171301956075699840",
+    "Gaia DR1 2966142794446623232",
+    "Gaia DR1 395989834300077184",
+    "Gaia DR1 5313357127682704000",
+    "Gaia DR1 5642134365925299200",
+    "Gaia DR1 5845752443239150208",
+    "Gaia DR1 5878098391701351552",
+    "Gaia DR2 1022649893775425536",
+    "Gaia DR2 1999938915668373248",
+    "Gaia DR2 2171301960385231488",
+    "Gaia DR2 248092807261892352",
+    "Gaia DR2 248092811557890048",
+    "Gaia DR2 2966142798743567616",
+    "Gaia DR2 3230233289730648576",
+    "Gaia DR2 3326278791515461120",
+    "Gaia DR2 395989834300077184",
+    "Gaia DR2 426220189253173760",
+    "Gaia DR2 4472344707982459008",
+    "Gaia DR2 5642134370230112768",
+    "Gaia DR2 5845752443239150208",
+    "Gaia DR2 5878098391701351552",
+    "Gaia DR3 1022649893775425536",
+    "Gaia DR3 1863968256892850176",
+    "Gaia DR3 1986834455045955968",
+    "Gaia DR3 1999938915668373248",
+    "Gaia DR3 2009385266730139264",
+    "Gaia DR3 2171301960385231488",
+    "Gaia DR3 248092807261892352",
+    "Gaia DR3 248092811557890048",
+    "Gaia DR3 2942881977422996224",
+    "Gaia DR3 2966142798743567616",
+    "Gaia DR3 3230233289730648576",
+    "Gaia DR3 3326278791515461120",
+    "Gaia DR3 395989834300077184",
+    "Gaia DR3 4152754297407470848",
+    "Gaia DR3 4205393588382859392",
+    "Gaia DR3 426220189253173760",
+    "Gaia DR3 430109436760422656",
+    "Gaia DR3 4472344707982459008",
+    "Gaia DR3 4918705781283781888",
+    "Gaia DR3 5313357131995843072",
+    "Gaia DR3 5642134370230112768",
+    "Gaia DR3 5711647277742445824",
+    "Gaia DR3 5845752443239150208",
+    "Gaia DR3 5861893759322585984",
+    "Gaia DR3 5878098391701351552",
+    "HD 298370A",
+    "HIC  16644",
+    "HIC  72367",
+    "LAMOST J043536.15-005226.7",
+    "LS III +49   28",
+    "NGC  7243   525",
+    "NSV  2975",
+    "PPM  46328",
+    "PPM 360992",
+    "SAO  38947",
+    "SAO 252890",
+    "SDSS J091356.13+525418.6",
+    "SSTGLMC G316.8198-00.7287",
+    "SV* BV   566",
+    "SV* P   376",
+    "SV* R   194",
+    "SV* SON  4555",
+    "SV* SVS   978",
+    "TIC 119109820",
+    "TIC 122740282",
+    "TIC 124224389",
+    "TIC 1344089",
+    "TIC 142906104",
+    "TIC 161804740",
+    "TIC 201743199",
+    "TIC 206898684",
+    "TIC 229082842",
+    "TIC 251075427",
+    "TIC 252175910",
+    "TIC 281497865",
+    "TIC 283933167",
+    "TIC 293599800",
+    "TIC 294852834",
+    "TIC 318952577",
+    "TIC 324354226",
+    "TIC 417497545",
+    "TIC 430964687",
+    "TIC 431183787",
+    "TIC 431770988",
+    "TIC 437393233",
+    "TIC 448341902",
+    "TIC 93420238",
+    "TYC 3313-1181-1",
+    "TYC 3313-1181-2",
+    "TYC 3599-780-1",
+    "TYC 3614-2566-1",
+    "TYC 3652-232-1",
+    "TYC 3681-372-1",
+    "TYC 3806-1281-1",
+    "TYC 5926-698-1",
+    "TYC 6583-1997-1",
+    "TYC 8178-1572-1",
+    "TYC 9007-2121-1",
+    "TYC 9252-2332-1",
+    "UCAC2   9666637",
+    "UCAC4 162-000405",
+    "UCAC4 194-027034",
+    "UCAC4 360-011803",
+    "UCAC4 386-097271",
+    "UCAC4 446-006793",
+    "UCAC4 691-117787",
+    "UCAC4 737-098528",
+    "V* CN Cir",
+    "V* V537 Cyg",
+    "V* V578 Per",
+    "WDS J09218-5113A",
+    "WISE J043536.15-005226.7",
+    "WISE J060906.26-180614.5",
+    "WISE J224055.72+480428.0",
+    "WISEA J043536.15-005226.8",
+    "ZTF J003500.72+605045.1",
+    "ZTF J010642.85+594943.1",
+    "ZTF J175023.69+035527.5",
+    "ZTF J182254.58-125935.2",
+    "ZTF J224055.70+480427.8",
+    "ZTF J231926.77+571203.7"
+  ],
+  "arxiv_access": {
+    "2612.04279.pdf": {
+      "accessed": "2026-12-18T02:44:26Z",
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 11 Dec 2026 17:11:40 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.04279"
+      },
+      "sha256": "b2afe4ca0bf95decef3270adc0c2f9c167cc4571b86533b4b251acbc75d3711c",
+      "size": 6810619
+    },
+    "2612.04293.pdf": {
+      "accessed": "2026-12-18T02:44:28Z",
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 11 Dec 2026 17:11:42 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.04293"
+      },
+      "sha256": "55d1385024f17a04aa3e55a2cf9dc6466ddc480e7ed8af9e57baf714ea530c56",
+      "size": 16979429
+    },
+    "2612.04623.pdf": {
+      "accessed": "2026-12-18T02:44:59Z",
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 11 Dec 2026 17:12:25 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.04623"
+      },
+      "sha256": "61170b5ac3c5844b4723714d27edddbdad495090575a42e7e43da5a28ab3c9a3",
+      "size": 50092134
+    },
+    "2612.07386.pdf": {
+      "accessed": "2026-12-18T02:44:25Z",
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 11 Dec 2026 17:18:51 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.07386"
+      },
+      "sha256": "f50be5700ea958efc0ed6f56e0be261ce23f081ad71fc012b3f8536263301a81",
+      "size": 16964299
+    },
+    "2612.10109.pdf": {
+      "accessed": "2026-12-18T02:44:28Z",
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 11 Dec 2026 17:24:35 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.10109"
+      },
+      "sha256": "00aa2d967048a94bd8a73d22d9063cc1fefafbd9f9a8f368079a53d604caee8d",
+      "size": 2275057
+    },
+    "2612.18653.pdf": {
+      "accessed": "2026-12-18T02:44:20Z",
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 16 Dec 2026 18:22:48 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.18653"
+      },
+      "sha256": "8ca434329a941216527cbaa9724cd299e082c5b2fbaf421d55ae424bab19f642",
+      "size": 697378
+    },
+    "2612.27051.pdf": {
+      "accessed": "2026-12-18T02:44:24Z",
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 17 Dec 2026 04:11:09 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/pdf/2612.27051"
+      },
+      "sha256": "34e0ebe1ba663039051321d728c6bc15522a65b601b377ceed5812e8cec8874a",
+      "size": 743675
+    }
+  },
+  "axspecific_meta": {
+    "accessed": "2026-12-18T02:47:57Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 70,
+        "search_query": "all:\"395989834300077184\" OR all:\"2009385266730139264\" OR all:\"2966142798743567616\" OR all:\"2942881977422996224\" OR all:\"4918705781283781888\" OR all:\"3230233289730648576\" OR all:\"5642134370230112768\" OR all:\"TYC 3652-232-1\" OR all:\"ZTF J231926.77+571203.7\" OR all:\"TYC 5926-698-1\" OR all:\"ATO J092.2761-18.1040\" OR all:\"UCAC4 162-000405\" OR all:\"1SWASP J043536.13-005226.5\" OR all:\"ATO J131.5006-29.8270\" OR all:\"TYC 6583-1997-1\"",
+        "sortBy": "submittedDate",
+        "sortOrder": "descending"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "e3fadf299008c68efc3d8947c3907581a5f811436eea353c72e3025bf9f566c1",
+    "size": 1618
+  },
+  "axvim": {
+    "hits": [
+      [
+        "http://arxiv.org/abs/2612.18653v1",
+        "A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367"
+      ],
+      [
+        "http://arxiv.org/abs/2612.12310v1",
+        "Old But Fast: Rapidly Rotating M Dwarfs in Wide Binaries with a White Dwarf"
+      ],
+      [
+        "http://arxiv.org/abs/2612.11985v1",
+        "The $\u03c0^1$ Gruis close binary system as seen by VLTI/MATISSE: New orbital constraints and the evolution of its plume-like structure"
+      ],
+      [
+        "http://arxiv.org/abs/2612.08306v1",
+        "Already eccentric on the asymptotic giant branch: Gaia DR4 orbits and convective photocentre motion of AGB stars"
+      ],
+      [
+        "http://arxiv.org/abs/2612.07721v1",
+        "The Discovery of Two Warm DQs with Resolved Companions: The True Age of a Merger Remnant"
+      ],
+      [
+        "http://arxiv.org/abs/2612.07386v1",
+        "Gaia DR4: Single-lined spectroscopic binaries and multiple systems"
+      ],
+      [
+        "http://arxiv.org/abs/2612.06171v1",
+        "Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets"
+      ],
+      [
+        "http://arxiv.org/abs/2612.05719v1",
+        "Gaia DR4: Astrometric processing of resolved pairs"
+      ],
+      [
+        "http://arxiv.org/abs/2612.05617v2",
+        "A magnetic white dwarf merger product orbiting the nearest known black hole"
+      ],
+      [
+        "http://arxiv.org/abs/2612.04810v1",
+        "Testing the temporal stability of the optical--radio celestial reference frame tie with Gaia DR4 and VLBI time series"
+      ],
+      [
+        "http://arxiv.org/abs/2612.04293v1",
+        "Gaia Data Release 4: The multiplicity of massive and intermediate-mass stars"
+      ],
+      [
+        "http://arxiv.org/abs/2612.03650v1",
+        "Gaia Data Release 4 : Mass-luminosity relation"
+      ],
+      [
+        "http://arxiv.org/abs/2612.03619v2",
+        "Gaia Data Release 4: High-accuracy dynamics of the nearest stars"
+      ],
+      [
+        "http://arxiv.org/abs/2612.02820v1",
+        "Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery"
+      ],
+      [
+        "http://arxiv.org/abs/2611.22454v1",
+        "Unveiling the mutual inclination distribution in astrometric surveys"
+      ],
+      [
+        "http://arxiv.org/abs/2611.14690v1",
+        "Astrometric modeling of unresolved variable binary systems"
+      ],
+      [
+        "http://arxiv.org/abs/2608.30641v1",
+        "Astrometric modeling of unresolved variable binary systems. II. Application to Gaia epoch astrometry of nearby pulsating and convective red giants"
+      ],
+      [
+        "http://arxiv.org/abs/2608.24556v1",
+        "Estimator forensics for the wide-binary gravity test: the eccentricity-triple coupling manufactures a pseudo-signal, and a pre-registered protocol for Gaia DR4"
+      ],
+      [
+        "http://arxiv.org/abs/2608.06453v2",
+        "Spectroscopic follow-up of compact object binary candidates from Gaia DR3: White dwarfs, neutron stars, black holes, and the parallax zeropoint"
+      ],
+      [
+        "http://arxiv.org/abs/2603.20429v2",
+        "Hide and Seek with Gaia. Detectability of Predicted Thin-Disc Metal-Rich RR Lyrae Binaries in Gaia DR3 and DR4"
+      ],
+      [
+        "http://arxiv.org/abs/2601.21125v2",
+        "Discovery of a compact hierarchical triple main-sequence star system while searching for binary stars with compact objects"
+      ],
+      [
+        "http://arxiv.org/abs/2510.17746v1",
+        "A search for black holes with metal-poor stellar companions: I. Survey sample selection and single epoch radial velocity follow-up"
+      ],
+      [
+        "http://arxiv.org/abs/2510.05982v2",
+        "Dormant black hole candidates from Gaia DR3 summary diagnostics"
+      ],
+      [
+        "http://arxiv.org/abs/2407.03662v4",
+        "Compact Binary Formation in Open Star Clusters III: Probability of Binary Black Holes Hidden in Gaia Black Hole Binary"
+      ]
+    ],
+    "query": "(all:\"Gaia DR4\" OR all:\"Gaia Data Release 4\") AND (all:\"VIMO\" OR all:\"triple\" OR all:\"variability-induced\")",
+    "total": "24"
+  },
+  "axvim_meta": {
+    "accessed": "2026-12-18T02:41:13Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 70,
+        "search_query": "(all:\"Gaia DR4\" OR all:\"Gaia Data Release 4\") AND (all:\"VIMO\" OR all:\"triple\" OR all:\"variability-induced\")",
+        "sortBy": "submittedDate",
+        "sortOrder": "descending"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "c2d578b836695a7dcbf12ef316408e70da433987937672728f9a36e7f1a68dc7",
+    "size": 176219
+  },
+  "concept": {
+    "Chromatic Astrometry": [
+      "findings/roman-wd-m6-binary-1440791069146031104.md"
+    ],
+    "VIMO": [
+      "findings/roman-fornax-a.md"
+    ],
+    "Variability-Induced": [
+      "findings/gaia-dr4-bright-zp-shoes-cepheid-h0.md"
+    ],
+    "Variability-induced": [
+      "findings/gaia-dr4-five-vim-triple-candidates.md"
+    ],
+    "chromatic astrometry": [
+      "findings/roman-wd-m6-binary-1440791069146031104.md",
+      "findings/spherex-hephaistos.md"
+    ],
+    "eclipse photocenter": [
+      "findings/hd-102579-b-eclipses.md"
+    ],
+    "photocenter shift": [
+      "findings/elg-23-j164930.md",
+      "findings/elg-27-j053005.md",
+      "findings/elg-64-j193251.md",
+      "findings/gaia-dr4-1990962124772487936.md",
+      "findings/gaia-dr4-five-vim-triple-candidates.md",
+      "findings/lp-368-128-gaia-carmenes-jwst.md",
+      "findings/lp-768-113-b.md",
+      "findings/tyc-4048-1664-1.md",
+      "findings/wisea-j063409-class1-outburst.md"
+    ],
+    "photocentre shift": [
+      "findings/gaia-bhoi-075-hidden-eclipsing-binary.md",
+      "findings/tyc-3134-244-1.md"
+    ],
+    "triple impostor": [
+      "findings/elg-32-j210552.md",
+      "findings/elg-33-j183527.md",
+      "findings/gaia-dr4-5369309453349923456.md",
+      "findings/gaia-dr4-dark-4132804144256105216.md",
+      "findings/gaia-dr4-dark-6699674615509460352.md",
+      "findings/gaia-dr4-five-ellipsoidal-dark-companions.md",
+      "findings/orthogon-w5-gaia-dr4-euclid-dark-remnants.md",
+      "findings/orthogon-w6a-gaia-dr4-asb1-dark-remnants.md"
+    ],
+    "variability-induced": [
+      "findings/gaia-compact-companion-mass-ratios-overstated.md",
+      "findings/gaia-dr4-compact-object-claims-audit.md",
+      "findings/gaia-dr4-five-vim-triple-candidates.md",
+      "findings/v2363-cyg-eclipse-timing-shift.md"
+    ]
+  },
+  "files_access": {
+    "24817706_fig_etv_overview.pdf": {
+      "accessed": "2026-12-18T02:42:14Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/24817706/files/fig_etv_overview.pdf/content"
+      },
+      "sha256": "3c0714d20641b5be1475d45b333d55f93c539ba81b09ff65ac317da875b656b3",
+      "size": 25981
+    },
+    "24817706_gaia_dr4_etv_triples_19systems.csv": {
+      "accessed": "2026-12-18T02:42:14Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/24817706/files/gaia_dr4_etv_triples_19systems.csv/content"
+      },
+      "sha256": "506930ba040626544e608d1dd3ec6e2167d57b1a21751b23a0a3f2780f16c3f4",
+      "size": 9822
+    },
+    "25163236_Mathur_2026_bhoi075_hidden_eclipsing_binary.pdf": {
+      "accessed": "2026-12-18T02:42:03Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25163236/files/Mathur_2026_bhoi075_hidden_eclipsing_binary.pdf/content"
+      },
+      "sha256": "df63859ead4237ef6d5f6e75d6c53a41f18321b539c77c031cab87d40a09371f",
+      "size": 226022
+    },
+    "25163236_bhoi075_hidden_eclipsing_binary_code.zip": {
+      "accessed": "2026-12-18T02:42:04Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25163236/files/bhoi075_hidden_eclipsing_binary_code.zip/content"
+      },
+      "sha256": "0b7d3459445cca849189f7264e444fbd9727d2f8c9b83a03158bfb2586f00600",
+      "size": 702466
+    },
+    "25184090_figure1-data.csv": {
+      "accessed": "2026-12-18T02:42:05Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25184090/files/figure1-data.csv/content"
+      },
+      "sha256": "d7e3029336fb93b6fdba088c96745fa9110599385c1abdaa10210a056b57b4d2",
+      "size": 10089
+    },
+    "25184090_note.pdf": {
+      "accessed": "2026-12-18T02:42:05Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25184090/files/note.pdf/content"
+      },
+      "sha256": "5c1b342e904ea6955a157d24572e1aafd18e6bfee8b5e203f8cfceb25914a9bf",
+      "size": 180849
+    },
+    "25184090_table.csv": {
+      "accessed": "2026-12-18T02:42:05Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25184090/files/table.csv/content"
+      },
+      "sha256": "ecd653a9bfc16a5343de8586fe6315821296b57aaf9b2e8ea0a17fead073318d",
+      "size": 387136
+    },
+    "25244484_ETVtriplesII_columns.csv": {
+      "accessed": "2026-12-18T02:42:11Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_columns.csv/content"
+      },
+      "sha256": "ace587600294e3599a2eddce5ce65336a9b90e5b16f90b6295391118f054e74c",
+      "size": 8869
+    },
+    "25244484_ETVtriplesII_final_set.csv": {
+      "accessed": "2026-12-18T02:42:13Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_final_set.csv/content"
+      },
+      "sha256": "1a99b27754e5b0a3f15f911e1d3f96900ae863e627f7157be05202c9b71008c0",
+      "size": 36020
+    },
+    "25244484_ETVtriplesII_jointfit.zip": {
+      "accessed": "2026-12-18T02:42:12Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_jointfit.zip/content"
+      },
+      "sha256": "0a4e4084006aa9ef5f24a7fbc2e3d06b83a0bdbe977dae90be0047fb346dbe25",
+      "size": 457187
+    },
+    "25244484_ETVtriplesII_note.pdf": {
+      "accessed": "2026-12-18T02:42:12Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_note.pdf/content"
+      },
+      "sha256": "4f42489dadc23746612090695b3687ca113c963d5148f416977bc8e981540b40",
+      "size": 782419
+    },
+    "25244484_ETVtriplesII_oc_per_target.zip": {
+      "accessed": "2026-12-18T02:42:13Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_oc_per_target.zip/content"
+      },
+      "sha256": "cac518c25ff9e0ba61cb422ceef595563b4ef3a32b46874591b2c3b6b4547693",
+      "size": 1538850
+    },
+    "25244484_ETVtriplesII_oc_points.csv": {
+      "accessed": "2026-12-18T02:42:14Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_oc_points.csv/content"
+      },
+      "sha256": "1fa46a32ddf9a382a328b56f8230707c7f77ec59424ae0325ccce31cf45e6ad5",
+      "size": 72949
+    },
+    "25244484_ETVtriplesII_prior_catalogues.csv": {
+      "accessed": "2026-12-18T02:42:10Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/ETVtriplesII_prior_catalogues.csv/content"
+      },
+      "sha256": "d04610bb0ddd5658cb4d5ce3be05ad1324e531a250657e833480a2c1f6dfaf4d",
+      "size": 4845
+    },
+    "25244484_regrade_ETV-T_II.csv": {
+      "accessed": "2026-12-18T02:42:09Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25244484/files/regrade_ETV-T_II.csv/content"
+      },
+      "sha256": "ee9fb5557bd6e7680ac372cf4d3b7e2d56c459419cdc3d65f00290e15ffd7833",
+      "size": 1639
+    },
+    "25265021_fig1_retrograde_triples.pdf": {
+      "accessed": "2026-12-18T02:42:09Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25265021/files/fig1_retrograde_triples.pdf/content"
+      },
+      "sha256": "cf9cd7e041debb2a80e2e4fff1af2551c23642b40b0ab8d950e270289fbe8556",
+      "size": 74654
+    },
+    "25265021_retrograde_triples_gaia_dr4_zenodo_bundle.zip": {
+      "accessed": "2026-12-18T02:42:10Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25265021/files/retrograde_triples_gaia_dr4_zenodo_bundle.zip/content"
+      },
+      "sha256": "7e7699135583ff66ed11cf8d96414334976e9dbbb89fc51a3de9d073190b65d4",
+      "size": 1025863
+    },
+    "25307447_ETVtriples_columns.csv": {
+      "accessed": "2026-12-18T02:42:08Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_columns.csv/content"
+      },
+      "sha256": "928a1e4e7cc20992ce91833527ba7b1eb968ce9d6a8cc64309869fa9649c23e7",
+      "size": 8292
+    },
+    "25307447_ETVtriples_final_set.csv": {
+      "accessed": "2026-12-18T02:42:08Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_final_set.csv/content"
+      },
+      "sha256": "0e6c33b26c54a9bedb5e4179f6c01f249cff338ebf777b6483d6b8a04a541df8",
+      "size": 19308
+    },
+    "25307447_ETVtriples_jointfit.zip": {
+      "accessed": "2026-12-18T02:42:07Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_jointfit.zip/content"
+      },
+      "sha256": "94fe38fc6e94334a4d80d41abd8c8a4913c7a3fd85a62869cf65fad4a97b02ed",
+      "size": 352662
+    },
+    "25307447_ETVtriples_note.pdf": {
+      "accessed": "2026-12-18T02:42:08Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_note.pdf/content"
+      },
+      "sha256": "99b1871ce73e8e90c54e29ce3955ee49c54d7d7dfb875f318fc2cbe96a413d52",
+      "size": 740314
+    },
+    "25307447_ETVtriples_oc_per_target.zip": {
+      "accessed": "2026-12-18T02:42:09Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_oc_per_target.zip/content"
+      },
+      "sha256": "cd7a127ffb1010c137daafefd7da81bdb704a79f4ced9bbf21227df484f7dcc0",
+      "size": 1229726
+    },
+    "25307447_ETVtriples_oc_points.csv": {
+      "accessed": "2026-12-18T02:42:06Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_oc_points.csv/content"
+      },
+      "sha256": "08721e5513349e6bde610a3f55fb0fa2474958eba2ccf205e8c6e3591bfd7116",
+      "size": 104086
+    },
+    "25307447_ETVtriples_prior_catalogues.csv": {
+      "accessed": "2026-12-18T02:42:06Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/ETVtriples_prior_catalogues.csv/content"
+      },
+      "sha256": "8c6f7350335b3db582e226560f758f49cf676910872af5bd79306fcab0ca225b",
+      "size": 4155
+    },
+    "25307447_regrade_ETV-T_I.csv": {
+      "accessed": "2026-12-18T02:42:09Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307447/files/regrade_ETV-T_I.csv/content"
+      },
+      "sha256": "b42d6bb1bf120286e9e720454fb147e65f047dac764752755c7043d28c551c5c",
+      "size": 2234
+    },
+    "25307550_V2874Cyg_code.zip": {
+      "accessed": "2026-12-18T02:42:02Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307550/files/V2874Cyg_code.zip/content"
+      },
+      "sha256": "f8ec0bc12890ea29f7c7c0524f1dff43a45692fbe269edd541f9e44ee9f4a39d",
+      "size": 121636
+    },
+    "25307550_V2874Cyg_columns.csv": {
+      "accessed": "2026-12-18T02:42:02Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307550/files/V2874Cyg_columns.csv/content"
+      },
+      "sha256": "e4039ef892a24a8b5a6d7dd12a270e35b3275686bee9784d0e66a52c99a452b1",
+      "size": 1684
+    },
+    "25307550_V2874Cyg_eclipse_timing.csv": {
+      "accessed": "2026-12-18T02:42:01Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307550/files/V2874Cyg_eclipse_timing.csv/content"
+      },
+      "sha256": "828751e558c56aa0563e3987e68f96f3ee0f77bf0d40fb520f1344a5fc96c798",
+      "size": 3647
+    },
+    "25307550_V2874Cyg_fit_results.csv": {
+      "accessed": "2026-12-18T02:42:01Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307550/files/V2874Cyg_fit_results.csv/content"
+      },
+      "sha256": "f658053b823c7f39c31067a4bbc05069843061bb31f391e998aad9e85516226b",
+      "size": 1704
+    },
+    "25307550_V2874Cyg_triple_note.pdf": {
+      "accessed": "2026-12-18T02:42:02Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307550/files/V2874Cyg_triple_note.pdf/content"
+      },
+      "sha256": "2152790b620798d367561630903d1151a04184eaaa9d38e7fb3c27fb6618d314",
+      "size": 265940
+    },
+    "25307550_regrade_V2874Cyg.csv": {
+      "accessed": "2026-12-18T02:42:01Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25307550/files/regrade_V2874Cyg.csv/content"
+      },
+      "sha256": "22bc946f1ccd9dd9be9b4c453cb322047867b96e4cfe13561545b12d12b25623",
+      "size": 691
+    },
+    "25327250_gaia_dr4_compact_triple_candidates_catalog_v2.0.0.csv": {
+      "accessed": "2026-12-18T02:42:16Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25327250/files/gaia_dr4_compact_triple_candidates_catalog_v2.0.0.csv/content"
+      },
+      "sha256": "ff7b4d5f287c36967e997712afc407204c908821cb2a954f7a548e890e59a5f7",
+      "size": 145966
+    },
+    "25327250_gaia_dr4_compact_triple_candidates_repro_v2.0.0.zip": {
+      "accessed": "2026-12-18T02:42:17Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25327250/files/gaia_dr4_compact_triple_candidates_repro_v2.0.0.zip/content"
+      },
+      "sha256": "88bdf2d2edf44a1eef5e9f2835b36e0e6c7725b34642f71db58ad6412a0e7d8d",
+      "size": 796567
+    },
+    "25327250_gaia_dr4_compact_triple_candidates_v2.0.0.pdf": {
+      "accessed": "2026-12-18T02:42:16Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25327250/files/gaia_dr4_compact_triple_candidates_v2.0.0.pdf/content"
+      },
+      "sha256": "642e3af66c7ce9d1073346aeda61a8fe0412646ba4ace33f5f1074d6ec52eda4",
+      "size": 786772
+    },
+    "25327250_gaia_tess_masked_priority7_v2.0.0.csv": {
+      "accessed": "2026-12-18T02:42:16Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25327250/files/gaia_tess_masked_priority7_v2.0.0.csv/content"
+      },
+      "sha256": "09f0bdff8ab7ce49235c5a1b35df30b409d4c8c018abd85512065c364c2a5285",
+      "size": 7141
+    },
+    "25338745_Mathur_2026_Gaia_compact_object_claims_rechecked.pdf": {
+      "accessed": "2026-12-18T02:42:04Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25338745/files/Mathur_2026_Gaia_compact_object_claims_rechecked.pdf/content"
+      },
+      "sha256": "da8764d31a13dcde49d07af9cdae5d12359550c89869ac4994ceb482813f0f0f",
+      "size": 622206
+    },
+    "25340388_r09_aa_draft_v1.pdf": {
+      "accessed": "2026-12-18T02:42:15Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25340388/files/r09_aa_draft_v1.pdf/content"
+      },
+      "sha256": "934a8dae2abf56e941e28041ce711145641dbe4138563338c60ef4501afbef74",
+      "size": 241153
+    },
+    "25340388_r09_zenodo_v1.zip": {
+      "accessed": "2026-12-18T02:42:15Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25340388/files/r09_zenodo_v1.zip/content"
+      },
+      "sha256": "01f809a4d2874a038fd252ffc94c65b815d584b0e544594919370694927d9ecf",
+      "size": 703262
+    },
+    "25363978_Mathur_2026_HD91728_research_note_v2.pdf": {
+      "accessed": "2026-12-18T02:42:15Z",
+      "content_type": "application/octet-stream, application/octet-stream",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25363978/files/Mathur_2026_HD91728_research_note_v2.pdf/content"
+      },
+      "sha256": "378b068cb1df3c4d43d6dd19d920450e315d2603f5eaa1b5c704320eb2ee7bb8",
+      "size": 219346
+    },
+    "25363978_hd91728_numbers.csv": {
+      "accessed": "2026-12-18T02:42:14Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25363978/files/hd91728_numbers.csv/content"
+      },
+      "sha256": "b12fef18e9ee8b9c48b7fc87f9e349eaf0b323e05c8ffe76a65e37571836e7be",
+      "size": 1538
+    }
+  },
+  "first_light": {
+    "2026-12-02": [],
+    "2026-12-03": [],
+    "2026-12-04": [],
+    "2026-12-05": [],
+    "2026-12-06": [],
+    "2026-12-07": [],
+    "2026-12-08": [],
+    "2026-12-09": [],
+    "2026-12-10": [],
+    "2026-12-11": [],
+    "2026-12-12": [],
+    "2026-12-13": [],
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+  },
+  "hits": {
+    "248092811557890048": [
+      "findings/gaia-dr4-bh-impostor-triples.md"
+    ],
+    "V* V578 Per": [
+      "findings/gaia-dr4-bh-impostor-triples.md"
+    ]
+  },
+  "stats": {
+    "absent": [],
+    "accessed": "2026-12-18T02:40:09Z",
+    "md": 1452,
+    "prs": 168,
+    "sha": "28ba47b032799ee45933cb431df8ce27a3a645a3"
+  },
+  "utc": "2026-12-18T02:40:34Z",
+  "zal": {
+    "hits": [
+      [
+        25307550,
+        "V2874 Cyg is a hierarchical triple: a Gaia DR4 astrometric orbit and a light-travel-time signal seen in Gaia-free TESS and WISE eclipse times"
+      ],
+      [
+        24988797,
+        "Spatial\u2013Energetic Constraints on Anomalous Circumstellar Optical Scatterers Using Gaia DR4 Epoch Astrometry and Multiwavelength Observations: Theoretical Framework, Feasibility Analysis, and Preregistered Search Design"
+      ],
+      [
+        24881199,
+        "Replication Data and Code for: Orbital Pulsation-Modulated Variability-Induced Motion in Gaia DR4 and a Geometric Orbital-Cepheid Cross-Check of the Bright-Star Parallax Bias"
+      ],
+      [
+        18499248,
+        "Datasets and scripts from the paper \"Hide and Seek with Gaia. Detectability of Predicted Thin-Disc Metal-Rich RR Lyrae Binaries in Gaia DR3 and DR4.\""
+      ],
+      [
+        25338745,
+        "Rechecking Gaia Compact-Object Claims: No New Black Hole Among 63 Community Candidates"
+      ],
+      [
+        25184090,
+        "565 eclipsing binaries with a third star found from Gaia DR4 positions that move during eclipse, in a list of 1786"
+      ],
+      [
+        25103977,
+        "Gaia's Compact-Companion Mass Ratios Are Overstated, Leaving 44 of 262 Top Candidates Secure"
+      ],
+      [
+        25082098,
+        "Blending Behind Implausible Companion Masses in Gaia DR4 Resolved Pairs, a Gaia-Only Dimming Event, and Candidate Counter-Orbiting Triples (AS-048)"
+      ]
+    ],
+    "query": "(\"eclipse-locked\" OR \"orbital VIM\" OR \"eclipse-induced\" OR \"variability-induced\") AND \"Gaia\"",
+    "total": 8
+  },
+  "zal_meta": {
+    "accessed": "2026-12-18T02:46:00Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"eclipse-locked\" OR \"orbital VIM\" OR \"eclipse-induced\" OR \"variability-induced\") AND \"Gaia\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "1f4bf5244cd05ed86200b8362ae8274de10db6c0f561e6f1d0b7a916898e2687",
+    "size": 71657
+  },
+  "zid": {
+    "hits": [],
+    "query": "\"3326278791515461120\" OR \"426220189253173760\" OR \"2171301960385231488\" OR \"5861893759322585984\" OR \"5711647277742445824\" OR \"248092811557890048\" OR \"4472344707982459008\" OR \"430109436760422656\" OR \"1986834455045955968\" OR \"5845752443239150208\" OR \"1999938915668373248\" OR \"5313357131995843072\" OR \"4205393588382859392\" OR \"395989834300077184\" OR \"2009385266730139264\" OR \"2966142798743567616\" OR \"1022649893775425536\" OR \"5878098391701351552\" OR \"4152754297407470848\" OR \"2942881977422996224\" OR \"4918705781283781888\" OR \"3230233289730648576\" OR \"5642134370230112768\" OR \"1863968256892850176\"",
+    "total": 0
+  },
+  "zid_meta": {
+    "accessed": "2026-12-18T02:41:09Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"3326278791515461120\" OR \"426220189253173760\" OR \"2171301960385231488\" OR \"5861893759322585984\" OR \"5711647277742445824\" OR \"248092811557890048\" OR \"4472344707982459008\" OR \"430109436760422656\" OR \"1986834455045955968\" OR \"5845752443239150208\" OR \"1999938915668373248\" OR \"5313357131995843072\" OR \"4205393588382859392\" OR \"395989834300077184\" OR \"2009385266730139264\" OR \"2966142798743567616\" OR \"1022649893775425536\" OR \"5878098391701351552\" OR \"4152754297407470848\" OR \"2942881977422996224\" OR \"4918705781283781888\" OR \"3230233289730648576\" OR \"5642134370230112768\" OR \"1863968256892850176\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "317a7679e6e04a9d07fd00727c61adcd8f4508bb4c09d6c437798ea61e416ffb",
+    "size": 1115
+  },
+  "zrole": {
+    "hits": [
+      [
+        25307447,
+        "Eclipse-timing confirmation of Gaia DR4 astrometric orbits: 7 eclipsing binaries in hierarchical triples and 4 further candidates"
+      ],
+      [
+        25307550,
+        "V2874 Cyg is a hierarchical triple: a Gaia DR4 astrometric orbit and a light-travel-time signal seen in Gaia-free TESS and WISE eclipse times"
+      ],
+      [
+        25244484,
+        "Eclipse-timing confirmation of Gaia DR4 astrometric orbits II: 7 more eclipsing binaries in hierarchical triples and 4 further candidates"
+      ],
+      [
+        24972171,
+        "Eclipse-timing confirmation of Gaia DR4 astrometric orbits II (addendum): 1 more eclipsing binary in a hierarchical triple and 3 further candidates"
+      ],
+      [
+        24873199,
+        "Data and code for \"TIC 398268505: An Eccentric M-dwarf Eclipsing Binary in a Gaia DR4 Triple\""
+      ],
+      [
+        25365525,
+        "Research note: HD 29501 - companion is probably a close eclipsing pair of ordinary stars, not a dead star"
+      ],
+      [
+        25364676,
+        "Research note: s Eridani - Gaia's 4.3-year orbit comes from its known triple of ordinary stars"
+      ],
+      [
+        25362170,
+        "Research note: TYC 3694-3658-1 - unseen 1.3 solar-mass companion, but the star is listed as eclipsing"
+      ],
+      [
+        25362123,
+        "Research note: TYC 7771-349-1 - the system eclipses, so the companion is probably ordinary stars"
+      ],
+      [
+        25337517,
+        "Gaia DR4 epoch astrometry does not show the circumbinary planet proposed around DE CVn"
+      ],
+      [
+        25334989,
+        "Research note: TYC 3669-1329-1 - eclipses point to ordinary stars, not a dark companion"
+      ],
+      [
+        25163236,
+        "A Hidden Eclipsing Binary Explains Gaia-BHOI-075's Black Hole"
+      ],
+      [
+        25107322,
+        "Gaia Astrometry Rules Out Most Black-Hole Orbits Fitted to Its Sparse Velocities"
+      ],
+      [
+        24867803,
+        "NSVS 5923209: eclipse timing of a Gaia DR4 brown-dwarf candidate"
+      ],
+      [
+        24784851,
+        "Eclipse Timing of Gaia DR4 Outer Orbits: One Confirmed Hierarchical Triple, Two Probable and One Candidate"
+      ]
+    ],
+    "query": "\"photocentre\" AND (\"outer orbit\" OR \"eclipsing binary\") AND (\"astrometry\" OR \"Gaia\")",
+    "total": 15
+  },
+  "zrole_meta": {
+    "accessed": "2026-12-18T02:45:58Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"photocentre\" AND (\"outer orbit\" OR \"eclipsing binary\") AND (\"astrometry\" OR \"Gaia\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "977860abc5cd04d32d3ec8b8417a21033e9da23e6dd93c274116611057e8aae3",
+    "size": 161698
+  },
+  "zspecific": {
+    "hits": [],
+    "query": "\"395989834300077184\" OR \"2009385266730139264\" OR \"2966142798743567616\" OR \"2942881977422996224\" OR \"4918705781283781888\" OR \"3230233289730648576\" OR \"5642134370230112768\" OR \"TYC 3652-232-1\" OR \"ZTF J231926.77+571203.7\" OR \"TYC 5926-698-1\" OR \"ATO J092.2761-18.1040\" OR \"UCAC4 162-000405\" OR \"1SWASP J043536.13-005226.5\" OR \"ATO J131.5006-29.8270\" OR \"TYC 6583-1997-1\"",
+    "total": 0
+  },
+  "zspecific_meta": {
+    "accessed": "2026-12-18T02:47:57Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"395989834300077184\" OR \"2009385266730139264\" OR \"2966142798743567616\" OR \"2942881977422996224\" OR \"4918705781283781888\" OR \"3230233289730648576\" OR \"5642134370230112768\" OR \"TYC 3652-232-1\" OR \"ZTF J231926.77+571203.7\" OR \"TYC 5926-698-1\" OR \"ATO J092.2761-18.1040\" OR \"UCAC4 162-000405\" OR \"1SWASP J043536.13-005226.5\" OR \"ATO J131.5006-29.8270\" OR \"TYC 6583-1997-1\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "e65e3a406aa0359c6f3c4fe0a8fcbe2d7c7882c0b8a0828e8f37e8c39d03ac1e",
+    "size": 857
+  },
+  "zti": {
+    "hits": [],
+    "query": "\"TIC 119109820\" OR \"TIC 122740282\" OR \"TIC 124224389\" OR \"TIC 1344089\" OR \"TIC 142906104\" OR \"TIC 161804740\" OR \"TIC 201743199\" OR \"TIC 206898684\" OR \"TIC 229082842\" OR \"TIC 251075427\" OR \"TIC 252175910\" OR \"TIC 281497865\" OR \"TIC 283933167\" OR \"TIC 293599800\" OR \"TIC 294852834\" OR \"TIC 318952577\" OR \"TIC 324354226\" OR \"TIC 417497545\" OR \"TIC 430964687\" OR \"TIC 431183787\" OR \"TIC 431770988\" OR \"TIC 437393233\" OR \"TIC 448341902\" OR \"TIC 93420238\"",
+    "total": 0
+  },
+  "zti_meta": {
+    "accessed": "2026-12-18T02:41:11Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"TIC 119109820\" OR \"TIC 122740282\" OR \"TIC 124224389\" OR \"TIC 1344089\" OR \"TIC 142906104\" OR \"TIC 161804740\" OR \"TIC 201743199\" OR \"TIC 206898684\" OR \"TIC 229082842\" OR \"TIC 251075427\" OR \"TIC 252175910\" OR \"TIC 281497865\" OR \"TIC 283933167\" OR \"TIC 293599800\" OR \"TIC 294852834\" OR \"TIC 318952577\" OR \"TIC 324354226\" OR \"TIC 417497545\" OR \"TIC 430964687\" OR \"TIC 431183787\" OR \"TIC 431770988\" OR \"TIC 437393233\" OR \"TIC 448341902\" OR \"TIC 93420238\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "e8835ad1561c59d0a84e9cee342aa590168a31c725fb2cb2a828680eab6964de",
+    "size": 972
+  },
+  "ztr": {
+    "hits": [
+      [
+        25307447,
+        "Eclipse-timing confirmation of Gaia DR4 astrometric orbits: 7 eclipsing binaries in hierarchical triples and 4 further candidates"
+      ],
+      [
+        25265021,
+        "Supplemental Data and Reproduction Code: Two Retrograde Hierarchical Triples from Gaia DR4 (HD 200086 and TYC 5306-482-1)"
+      ],
+      [
+        25244484,
+        "Eclipse-timing confirmation of Gaia DR4 astrometric orbits II: 7 more eclipsing binaries in hierarchical triples and 4 further candidates"
+      ],
+      [
+        24817706,
+        "Data and code for \"Eclipse Timing Variations in Gaia DR4 Photometry Phased to Gaia DR4 Outer Orbits: 13 New Candidate Compact Triples\""
+      ],
+      [
+        25363978,
+        "Research note: HD 91728 - Gaia sees a second star's light; companion likely ordinary stars"
+      ],
+      [
+        25340388,
+        "A coplanar population among eclipsing hierarchical triples revealed by Gaia DR4 astrometry and eclipse timing: data and code"
+      ],
+      [
+        25327250,
+        "Candidate Compact Hierarchical Triples and Orbital Alignment in Gaia DR4 and TESS: Compact-Object Search Contaminants, Masked Population Survey, and Dynamical Weighing of HD 213036"
+      ],
+      [
+        25163236,
+        "A Hidden Eclipsing Binary Explains Gaia-BHOI-075's Black Hole"
+      ],
+      [
+        25311993,
+        "Discovery of a co-moving companion to the wide binary BD+17 3346 from Gaia DR4 all-source astrometry (Zimmerman 1 C = Gaia DR4 4550945633151517952)"
+      ],
+      [
+        25259560,
+        "ELG-58: A Nearby 7.096-Hour M4.5V Binary Hosting a Candidate Cool White Dwarf Companion"
+      ],
+      [
+        25258428,
+        "A Neutron Star Candidate Orbits TYC 1179-1576-1"
+      ],
+      [
+        25217392,
+        "A 2.4-Solar-Mass Dark Companion Hidden in Gaia DR4, Possibly the Heaviest Neutron Star or Lightest Black Hole"
+      ],
+      [
+        25212847,
+        "Candidate dormant neutron stars from Gaia DR4 epoch astrometry and radial velocities: a vetted 67-day system and a hierarchical triple with a 0.356-day eclipsing inner binary"
+      ],
+      [
+        25208722,
+        "Astrometric inclinations for 367,260 Gaia DR4 single-lined spectroscopic binaries, with supporting data for two research notes"
+      ],
+      [
+        25184370,
+        "A Long-Period Massive Unseen Companion Candidate Around the Red Giant Gaia DR4 237993350581248896 (2MASS J03275652+4204051): Joint Epoch Astrometry, Radial Velocities, Re-Measured LAMOST DR12 Spectra, and Model Caveats"
+      ],
+      [
+        25177920,
+        "A Unified TESS/TGLC-Var and Gaia DR4 Census of Variable Stars, Spectroscopic Binaries, and Hierarchical Triples in the Open Clusters NGC 4103, NGC 4349, and NGC 3532"
+      ],
+      [
+        25173801,
+        "Blind Deployment of SIP-CRN on Gaia DR4 non_single_star = 0 Stars: 25 Adversarially Verified New Astrometric and Joint Astrometric-Spectroscopic Binary Orbits"
+      ],
+      [
+        25107319,
+        "Gaia DR4 Giants With Apparently Dark, Heavier Companions Are Often Ultraviolet-Bright"
+      ],
+      [
+        25104163,
+        "Two New Massive-White-Dwarf or Neutron-Star Candidates Within 300 Light-Years"
+      ],
+      [
+        25104052,
+        "Gaia's Earlier Light Curves Find 50% More 4\u201310-Year Orbits Than ZTF Alone"
+      ],
+      [
+        25098777,
+        "Two Unclaimed Gaia DR4 Compact-Remnant Binaries at the Neutron-Star/Black-Hole Boundary and the Forensic Refutation of an Eclipsing Triple Impostor"
+      ],
+      [
+        25089072,
+        "Gaia DR4 Supplementary Multiple-Orbit Triples and Young-Star Binary Orbits: Mutual Inclinations, a Join-Key Note and an Infrared-Nebula Trap (AS-035)"
+      ],
+      [
+        25089054,
+        "Gaia DR4 Anomaly Candidates Across 1.26 Million Stars: Red Giants with Massive Companions, Hierarchical Triple Solutions, and Six Anomaly Populations (AS-027)"
+      ],
+      [
+        25089021,
+        "Pulsation-Period Leaks in Gaia DR4 Binary Solutions for RR Lyrae and Cepheids, with Hierarchical Eclipsing Multiples Recovered and Extended (AS-032)"
+      ],
+      [
+        24907399,
+        "Multi-Sector TESS Photometric Confirmation and Characterization of Two Newly Released Gaia DR4 Eclipsing Systems"
+      ]
+    ],
+    "query": "\"Gaia DR4\" AND (\"compact triples\" OR \"triple impostors\" OR \"eclipsing triples\" OR \"hierarchical triples\")",
+    "total": 29
+  },
+  "ztr2": {
+    "hits": [
+      [
+        24904470,
+        "Newtonian Gravity Confirmed at Low Accelerations with Gaia DR4 66-Month Wide Binaries"
+      ],
+      [
+        24773766,
+        "Direct 3D Detection of Coplanar Disk Fragmentation, Node-Invariant von Zeipel-Lidov-Kozai Eccentricity Excitation, and Six Guaranteed Retrograde Systems Across 399 Gaia DR4 Astrometric Triple Stars"
+      ],
+      [
+        24503726,
+        "PRIMEX-30 (V7.5) Software & Kinematic Analysis of 725 Wide Binary Systems (Gaia DR3) for Testing the R30 Model / Logiciel PRIMEX-30 (V7.5) et analyse cin\u00e9matique de 725 syst\u00e8mes binaires larges (Gaia DR3)"
+      ],
+      [
+        24041970,
+        "Same Stars, Two Gravities: The Wide-Binary Test and the Estimators That Divide It"
+      ]
+    ],
+    "query": "\"Gaia DR4\" AND (\"compact triples\" OR \"triple impostors\" OR \"eclipsing triples\" OR \"hierarchical triples\")",
+    "total": 29
+  },
+  "ztr2_meta": {
+    "accessed": "2026-12-18T02:45:57Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "page": 2,
+        "q": "\"Gaia DR4\" AND (\"compact triples\" OR \"triple impostors\" OR \"eclipsing triples\" OR \"hierarchical triples\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "a7a0d59e0b82a2323de49c9db62f19cdde74f4358c8af89297a5f060da9e490a",
+    "size": 40605
+  },
+  "ztr_meta": {
+    "accessed": "2026-12-18T02:41:06Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"Gaia DR4\" AND (\"compact triples\" OR \"triple impostors\" OR \"eclipsing triples\" OR \"hierarchical triples\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "25c90781d081c6b3e79efaa7327b1a272caa0fb0b7e97b26bada23cc018e600d",
+    "size": 234515
+  },
+  "zvim": {
+    "hits": [
+      [
+        25307550,
+        "V2874 Cyg is a hierarchical triple: a Gaia DR4 astrometric orbit and a light-travel-time signal seen in Gaia-free TESS and WISE eclipse times"
+      ],
+      [
+        24988797,
+        "Spatial\u2013Energetic Constraints on Anomalous Circumstellar Optical Scatterers Using Gaia DR4 Epoch Astrometry and Multiwavelength Observations: Theoretical Framework, Feasibility Analysis, and Preregistered Search Design"
+      ],
+      [
+        24881199,
+        "Replication Data and Code for: Orbital Pulsation-Modulated Variability-Induced Motion in Gaia DR4 and a Geometric Orbital-Cepheid Cross-Check of the Bright-Star Parallax Bias"
+      ],
+      [
+        25338745,
+        "Rechecking Gaia Compact-Object Claims: No New Black Hole Among 63 Community Candidates"
+      ],
+      [
+        25319779,
+        "ELG-64 (2MASS J19325118+0817564): A >=157-Day Strictly Achromatic Super-Eclipse of a Bare 2.4 Gyr F5V Main-Sequence Star in Gaia DR4"
+      ],
+      [
+        25163236,
+        "A Hidden Eclipsing Binary Explains Gaia-BHOI-075's Black Hole"
+      ],
+      [
+        25184090,
+        "565 eclipsing binaries with a third star found from Gaia DR4 positions that move during eclipse, in a list of 1786"
+      ],
+      [
+        25103977,
+        "Gaia's Compact-Companion Mass Ratios Are Overstated, Leaving 44 of 262 Top Candidates Secure"
+      ],
+      [
+        25082098,
+        "Blending Behind Implausible Companion Masses in Gaia DR4 Resolved Pairs, a Gaia-Only Dimming Event, and Candidate Counter-Orbiting Triples (AS-048)"
+      ]
+    ],
+    "query": "(\"Gaia DR4\" OR \"GDR4\") AND (\"VIMO\" OR \"variability-induced\" OR \"photocentre shift\" OR \"photocenter shift\")",
+    "total": 9
+  },
+  "zvim_meta": {
+    "accessed": "2026-12-18T02:41:08Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"Gaia DR4\" OR \"GDR4\") AND (\"VIMO\" OR \"variability-induced\" OR \"photocentre shift\" OR \"photocenter shift\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "cee0213cfb719f494dabd854bf2968cf3b78cc3f0f2eccf42a9cfbc4c3463c08",
+    "size": 85071
+  }
+}

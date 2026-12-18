@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2LxOFT/Ac/TNL+O6yNBobuMjT4Y</id>
+  <title>arXiv Query: search_query=all:"395989834300077184" OR all:"2009385266730139264" OR all:"2966142798743567616" OR all:"2942881977422996224" OR all:"4918705781283781888" OR all:"3230233289730648576" OR all:"5642134370230112768" OR all:"TYC 3652-232-1" OR all:"ZTF J231926.77+571203.7" OR all:"TYC 5926-698-1" OR all:"ATO J092.2761-18.1040" OR all:"UCAC4 162-000405" OR all:"1SWASP J043536.13-005226.5" OR all:"ATO J131.5006-29.8270" OR all:"TYC 6583-1997-1"&amp;id_list=&amp;start=0&amp;max_results=70</title>
+  <updated>2026-12-18T02:47:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22395989834300077184%22+OR+(all:%222009385266730139264%22+OR+(all:%222966142798743567616%22+OR+(all:%222942881977422996224%22+OR+(all:%224918705781283781888%22+OR+(all:%223230233289730648576%22+OR+(all:%225642134370230112768%22+OR+(all:%22TYC+3652-232-1%22+OR+(all:%22ZTF+J231926.77%2B571203.7%22+OR+(all:%22TYC+5926-698-1%22+OR+(all:%22ATO+J092.2761-18.1040%22+OR+(all:%22UCAC4+162-000405%22+OR+(all:%221SWASP+J043536.13-005226.5%22+OR+(all:%22ATO+J131.5006-29.8270%22+OR+all:%22TYC+6583-1997-1%22)))))))))))))&amp;start=0&amp;max_results=70&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>70</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

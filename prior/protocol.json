@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-18T02:39:21Z",
+  "hashes": {
+    "al_transfer.md": "209794a1a7cd4ce5bbb5df4c01d4d0c1f50e8bc9f5efca5902ed72e4002d14b0",
+    "al_plan.md": "2e9cc25f67e5d6e145841cf3178249713141da7b9476f644558d37b7fd7be799",
+    "al_target.py": "9cf60d36799235e3cb07211608450b025e48948e78c6d86ec001420af050942f",
+    "al_sample.csv": "6e52013e6f34ca904e81cb231dcb4e7ae258863b9558b4f71206ebbad83b0ab1"
+  },
+  "first": [
+    "al00",
+    "al01",
+    "al02",
+    "al03",
+    "al04",
+    "al05",
+    "al06",
+    "al07"
+  ]
+}

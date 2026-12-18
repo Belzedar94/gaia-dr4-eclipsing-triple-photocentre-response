@@ -1,0 +1,66 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 8.366,
+      "inputs_sha256": "1e0b6ea2f1df57fd93f9d8236acae9881c96ca2fbec3241b09f5220cc3920c12",
+      "output_sha256": {
+        "replay/checks.png": "9be0bf776cf5d575e6ff24a715eab691a073ba0726358c0ea51719671a16106a",
+        "replay/conditional_positions.csv": "ad7aef74e032999a801a8431272009868ade1011b1e700398f33188ff19f8ff8",
+        "replay/effects.csv": "d586a33fc36a2b002c806ad59ce409264fd50e1b54bb6648bfe3f73d92621f63",
+        "replay/empirical_null.csv": "921af5b11c2f9a7ff34d386c339e27e4843aece53cfd033b08f1d50a608103e2",
+        "replay/field_checks.csv": "cbef599e249ac19eae1fc5381634f347855290a977415b65eb403facfb20595a",
+        "replay/free_joint_orbits.csv": "4cac4e5147f4db8d8b4c00489086291fc99c9589b2e709601d4dfd5bb81ab4d5",
+        "replay/phase_predictions.csv": "4063f062a8990a758f6ecb18f299560ca5fc57b96021f43cbede3282ff92f653",
+        "replay/results.json": "68a37e194d6cee364c176013ee58ae400f8d6e98861ce1d6bdc9c24a807daad0",
+        "replay/targets.csv": "b4c2b84cc67ce55de41733f99ae99d467eae4d5f5904202cf1cb91e00d3fffc4",
+        "replay/transfer.png": "9dc49c81f6b7b08258d25a22c89b472658a2982fd8812caa97dee27a234287b6",
+        "replay/velocities_and_tess.csv": "9edeff8ce937747c92987a167cd917a549c845bdaa96a83f9af0efb0c235de3e"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "OK 64 inputs 2400 visits scale 0.945234 null 0 injection 1.00467",
+      "tag": "a",
+      "utc": "2026-12-18T02:51:19Z",
+      "verifier_sha256": "f81a7fda5ad108694ea1856fa5c479e4ea6d893f03626930264eb4e270bff93c"
+    },
+    {
+      "elapsed": 7.821,
+      "inputs_sha256": "1e0b6ea2f1df57fd93f9d8236acae9881c96ca2fbec3241b09f5220cc3920c12",
+      "output_sha256": {
+        "replay/checks.png": "9be0bf776cf5d575e6ff24a715eab691a073ba0726358c0ea51719671a16106a",
+        "replay/conditional_positions.csv": "ad7aef74e032999a801a8431272009868ade1011b1e700398f33188ff19f8ff8",
+        "replay/effects.csv": "d586a33fc36a2b002c806ad59ce409264fd50e1b54bb6648bfe3f73d92621f63",
+        "replay/empirical_null.csv": "921af5b11c2f9a7ff34d386c339e27e4843aece53cfd033b08f1d50a608103e2",
+        "replay/field_checks.csv": "cbef599e249ac19eae1fc5381634f347855290a977415b65eb403facfb20595a",
+        "replay/free_joint_orbits.csv": "4cac4e5147f4db8d8b4c00489086291fc99c9589b2e709601d4dfd5bb81ab4d5",
+        "replay/phase_predictions.csv": "4063f062a8990a758f6ecb18f299560ca5fc57b96021f43cbede3282ff92f653",
+        "replay/results.json": "68a37e194d6cee364c176013ee58ae400f8d6e98861ce1d6bdc9c24a807daad0",
+        "replay/targets.csv": "b4c2b84cc67ce55de41733f99ae99d467eae4d5f5904202cf1cb91e00d3fffc4",
+        "replay/transfer.png": "9dc49c81f6b7b08258d25a22c89b472658a2982fd8812caa97dee27a234287b6",
+        "replay/velocities_and_tess.csv": "9edeff8ce937747c92987a167cd917a549c845bdaa96a83f9af0efb0c235de3e"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "OK 64 inputs 2400 visits scale 0.945234 null 0 injection 1.00467",
+      "tag": "b",
+      "utc": "2026-12-18T02:51:27Z",
+      "verifier_sha256": "f81a7fda5ad108694ea1856fa5c479e4ea6d893f03626930264eb4e270bff93c"
+    }
+  ],
+  "start": "2026-12-18T02:51:11Z"
+}
